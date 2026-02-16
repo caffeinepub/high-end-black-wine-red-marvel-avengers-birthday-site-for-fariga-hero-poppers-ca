@@ -1,0 +1,37 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-16T16:01:29.634Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Promote the currently deployed draft version (the version referenced as “Draft Version 8”) to be the live/production version of the app so that the public/live URL serves that exact build.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/docs/live-promotion-draft-v8.md"
+        ],
+        "matchedFiles": [
+          "frontend/docs/live-promotion-draft-v8.md"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/docs/live-promotion-draft-v8.md",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

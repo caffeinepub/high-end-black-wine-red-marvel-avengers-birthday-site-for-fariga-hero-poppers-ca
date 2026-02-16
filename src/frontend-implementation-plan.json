@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fariga Birthday Luxe — Promote Draft Version 8 to Live",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Document and execute a no-code promotion of “Draft Version 8” to the live/production deployment, including cache-busting verification steps.",
+      "acceptanceCriteria": [
+        "The app’s live/production URL resolves to the same build as Draft Version 8 (no content or asset mismatch).",
+        "A hard refresh of the live site loads the updated version without requiring cached assets from the draft URL.",
+        "The deployment process completes without requiring any code changes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/docs/live-promotion-draft-v8.md",
+          "operation": "create",
+          "description": "Add a runbook describing how to promote the already-deployed Draft Version 8 build to the live/production URL without modifying frontend code, including explicit verification steps for build parity and post-promotion hard-refresh/cache validation (e.g., ensuring the live URL serves the same compiled assets as the draft)."
+        }
+      ]
+    }
+  ]
+}

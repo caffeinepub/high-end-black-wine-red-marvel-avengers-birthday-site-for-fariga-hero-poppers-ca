@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Promote current draft to live deployment",
+  "projectName": "Fariga Birthday Luxe",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Promote the currently deployed draft version (the version referenced as “Draft Version 8”) to be the live/production version of the app so that the public/live URL serves that exact build.",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Make this version live",
+          "🎬 Draft Version 8 successfully deployed and ready"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app’s live/production URL resolves to the same build as Draft Version 8 (no content or asset mismatch).",
+        "A hard refresh of the live site loads the updated version without requiring cached assets from the draft URL.",
+        "The deployment process completes without requiring any code changes."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any frontend or backend code unless required to complete the live promotion."
+  ],
+  "nonGoals": [
+    "Adding new features or changing styling/content as part of this request.",
+    "Backend schema changes or state migrations."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

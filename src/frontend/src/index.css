@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Great+Vibes&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Black base */
+        --background: 0.145 0 0;
+        --foreground: 0.985 0 0;
+        
+        /* Wine red palette - using OKLCH for rich, vibrant wine tones */
+        --wine-dark: 0.25 0.15 15;
+        --wine-accent: 0.45 0.22 15;
+        --wine-light: 0.75 0.18 15;
+        
+        /* UI elements */
+        --card: 0.205 0 0;
+        --card-foreground: 0.985 0 0;
+        --popover: 0.269 0 0;
+        --popover-foreground: 0.985 0 0;
+        --primary: 0.45 0.22 15;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.269 0 0;
+        --secondary-foreground: 0.985 0 0;
+        --muted: 0.269 0 0;
+        --muted-foreground: 0.708 0 0;
+        --accent: 0.45 0.22 15;
+        --accent-foreground: 0.985 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.45 0.22 15 / 30%;
+        --input: 0.45 0.22 15 / 30%;
+        --ring: 0.45 0.22 15;
+        
+        /* Chart colors */
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Playfair Display', serif;
+    }
+}
+
+@layer utilities {
+    /* Custom font families */
+    .font-display {
+        font-family: 'Playfair Display', serif;
+    }
+    
+    .font-script {
+        font-family: 'Great Vibes', cursive;
+    }
+
+    /* Hero headline glow for readability without background holder */
+    .hero-headline-glow {
+        text-shadow: 
+            0 0 20px oklch(var(--wine-accent) / 0.6),
+            0 0 40px oklch(var(--wine-accent) / 0.4),
+            0 2px 8px oklch(0 0 0 / 0.8);
+    }
+
+    /* Custom animations */
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes shimmer {
+        0%, 100% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+    }
+
+    @keyframes pulse-slow {
+        0%, 100% {
+            opacity: 0.3;
+        }
+        50% {
+            opacity: 0.6;
+        }
+    }
+
+    @keyframes spin-slow {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes twinkle {
+        0%, 100% {
+            opacity: 0.2;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 1;
+            transform: scale(1.2);
+        }
+    }
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+
+    @keyframes flicker {
+        0%, 100% {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+        25% {
+            opacity: 0.9;
+            transform: scale(1.05) translateY(-2px);
+        }
+        50% {
+            opacity: 1;
+            transform: scale(0.95) translateY(2px);
+        }
+        75% {
+            opacity: 0.95;
+            transform: scale(1.02) translateY(-1px);
+        }
+    }
+
+    @keyframes flicker-fast {
+        0%, 100% {
+            opacity: 0.6;
+            transform: scale(1.5) translateX(-10px);
+        }
+        50% {
+            opacity: 0.3;
+            transform: scale(1.8) translateX(-15px);
+        }
+    }
+
+    .animate-fade-in {
+        animation: fade-in 0.8s ease-out forwards;
+    }
+
+    .animate-shimmer {
+        background-size: 200% 200%;
+        animation: shimmer 3s ease-in-out infinite;
+    }
+
+    .animate-pulse-slow {
+        animation: pulse-slow 4s ease-in-out infinite;
+    }
+
+    .animate-spin-slow {
+        animation: spin-slow 20s linear infinite;
+    }
+
+    .animate-twinkle {
+        animation: twinkle 3s ease-in-out infinite;
+    }
+
+    .animate-float {
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .animate-flicker {
+        animation: flicker 0.3s ease-in-out infinite;
+    }
+
+    .animate-flicker-fast {
+        animation: flicker-fast 0.2s ease-in-out infinite;
+    }
+
+    .delay-1000 {
+        animation-delay: 1s;
+    }
+}

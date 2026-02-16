@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-promote-the-currently-deployed-draft-version-the-version-referenced-as-draft-version-8-to-be-the-live-production-version-of-the-app-so-that-the-public-live-url-serves-that-exact-build",
+      "title": "Promote the currently deployed draft version (the version referenced as “Draft Version 8”) to be the live/production version of the app so that the public/live URL serves that exact build.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "projectName": "Fariga Birthday Luxe",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

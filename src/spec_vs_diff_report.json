@@ -1,0 +1,47 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-16T16:01:29.631Z",
+  "summary": "The diff does not implement the requested live/production promotion of “Draft Version 8”; it only adds documentation and updates metadata/state files. Several added/updated items describe or track work beyond the BuildRequest (which explicitly targets deployment promotion without code changes).",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Promote the currently deployed draft version (“Draft Version 8”) to be the live/production version so the public/live URL serves that exact build (including hard-refresh parity without relying on draft-cached assets), completing without code changes.",
+      "reason": "No deployment/infrastructure configuration or release/promotion mechanism is shown in the diff. The only addition is a documentation file describing manual steps; there is no evidence the live URL is actually pointed to the Draft Version 8 build or that cache/asset parity is enforced.",
+      "evidence": [
+        "frontend/docs/live-promotion-draft-v8.md",
+        "frontend-file-summaries.txt",
+        "project_state.json"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Added a detailed “live promotion” documentation guide including references to specific UI/features (confetti, cake candles, carousel, 13 Snapchat photos, 18 quotes, wine-red styling, footer UTM links, etc.).",
+      "reason": "The BuildRequest only asks to promote an already-deployed draft to live with no code changes; it does not request new documentation or any specification of UI content/features.",
+      "evidence": [
+        "frontend/docs/live-promotion-draft-v8.md"
+      ]
+    },
+    {
+      "description": "Updated/introduced project tracking metadata marking REQ-1 as a pending new feature request (AR-1) in project_state.json.",
+      "reason": "The BuildRequest is a deployment promotion task, not a request to add/modify project-management state files.",
+      "evidence": [
+        "project_state.json"
+      ]
+    },
+    {
+      "description": "Modified frontend-file-summaries.txt with extensive descriptions of frontend components, styling, and even a “New section component” entry.",
+      "reason": "The BuildRequest explicitly constrains changes to those required for live promotion and has a non-goal of adding features/changing styling/content; updating summaries to include/describe these elements is not requested and suggests unrelated scope.",
+      "evidence": [
+        "frontend-file-summaries.txt"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/docs/live-promotion-draft-v8.md",
+    "project_state.json"
+  ]
+}

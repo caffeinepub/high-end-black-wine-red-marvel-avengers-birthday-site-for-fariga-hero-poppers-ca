@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-promote-the-currently-deployed-draft-version-the-version-referenced-as-draft-version-8-to-be-the-live-production-version-of-the-app-so-that-the-public-live-url-serves-that-exact-build",
+      "featureTitle": "Promote the currently deployed draft version (the version referenced as “Draft Version 8”) to be the live/production version of the app so that the public/live URL serves that exact build.",
+      "files": [
+        "frontend/docs/live-promotion-draft-v8.md"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,2 +1,3 @@
-# high-end-black-wine-red-marvel-avengers-birthday-site-for-fariga-hero-poppers-ca
-Exported from Caffeine project: Update birthday hero headline background and add cake image to Cake section
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
